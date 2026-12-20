@@ -1,6 +1,6 @@
 # GPX Sample Kit — editorial facts
 
-Status: version **1.0.0**, GitHub publication authorized by the owner. Public repository: [LuigiConte/gpx-sample-kit](https://github.com/LuigiConte/gpx-sample-kit). Release target: `https://github.com/LuigiConte/gpx-sample-kit/releases/tag/v1.0.0`. See `RELEASE_READINESS.md` for validation and publication verification.
+Status: version **1.0.0**, published on GitHub. Public repository: [LuigiConte/gpx-sample-kit](https://github.com/LuigiConte/gpx-sample-kit). Release: `https://github.com/LuigiConte/gpx-sample-kit/releases/tag/v1.0.0`. See `RELEASE_READINESS.md` for validation and publication verification.
 
 ## Identity and factual description
 
@@ -76,7 +76,7 @@ Samples plus manifest: CC0 1.0 Universal, full legal text `licenses/CC0-1.0.txt`
 
 Questions: `https://freegpxviewer.com/contact`. Cite GPX Sample Kit and invite synthetic examples, not personal traces. No email invented. Contact destination is the existing Free GPX Viewer contact page.
 
-GitHub publication is authorized. Repository, CI and release assets are checked during publication; no package registry publication or Pages activation is included. The gallery runs from the extracted download.
+GitHub publication includes the public repository, CI and a versioned release; no package registry publication or Pages activation is included. The gallery runs from the extracted download.
 
 
 ## Runnable real-parser examples (current candidate)

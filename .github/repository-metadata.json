@@ -16,7 +16,7 @@
     "free-gpx-viewer"
   ],
   "intended_visibility": "public",
-  "publication_status": "publication-authorized",
+  "publication_status": "public",
   "default_branch": "main",
   "social_preview_source": "assets/cover.svg",
   "social_preview_upload": "assets/social-preview.jpg",

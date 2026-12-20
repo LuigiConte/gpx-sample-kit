@@ -1,6 +1,6 @@
 # Release readiness — GPX Sample Kit 1.0.0
 
-Version 1.0.0. Repository: [LuigiConte/gpx-sample-kit](https://github.com/LuigiConte/gpx-sample-kit). The owner authorized GitHub publication after reviewing the gallery and parser examples. The repository has been created public; source, remote CI and release asset verification are recorded as publication completes. GitHub Pages, package registries and parent-site deployment remain outside this release.
+Version 1.0.0. Repository: [LuigiConte/gpx-sample-kit](https://github.com/LuigiConte/gpx-sample-kit). The owner authorized GitHub publication after reviewing the gallery and parser examples. Repository, reviewed source and versioned downloads are published through GitHub. GitHub Pages, package registries and parent-site deployment remain outside this release.
 
 ## What the candidate now provides
 
@@ -46,7 +46,7 @@ The HTML example page is generated from the Markdown guide’s runnable snippets
 
 ## Limits and checks not claimed
 
-- Python 3.9+ and Node.js 20+ are the documented minimums based on used syntax/APIs; execution here used Python 3.11.9 and Node 22.14.0. Remote CI is configured for Python 3.12 and Node 22; its actual result is checked before the release is finalized.
+- Python 3.9+ and Node.js 20+ are the documented minimums based on used syntax/APIs; execution here used Python 3.11.9 and Node 22.14.0. Remote CI ran successfully with Python 3.12 and Node 22 in the initial published workflow run linked below.
 - One local browser engine checked at desktop/mobile viewport sizes; no claim about every browser, device or assistive technology.
 - The suites test twelve small, bounded, known fixtures. They are not general upload handlers, fuzzing tools, hardened XML importers, exhaustive GPX conformance tests or guarantees of parser security.
 - The GeoJSON suite applies an explicit representation projection. It does not claim that GeoJSON preserves empty GPX segments, original object ordering or every XML field. Timed routes, single-point segments and completely empty tracks are not represented in the current fixture set.
@@ -64,3 +64,13 @@ GitHub publication is authorized. The independent project repository must includ
 3. Verify remote CI, README images and contact destinations. Apply the prepared repository metadata and social preview.
 4. Create `v1.0.0` and a release using `.github/RELEASE_TEMPLATE.md`; attach the reproducible ZIP and its checksum. Download the public asset and verify its checksum against the local artifact.
 5. Keep GitHub Pages disabled. Publish related editorial articles separately.
+
+
+## Publication verification
+
+- Public repository: https://github.com/LuigiConte/gpx-sample-kit — owner LuigiConte, default branch main, separate history containing only this project.
+- Initial remote validation: [successful GitHub Actions run](https://github.com/LuigiConte/gpx-sample-kit/actions/runs/50618248616), including schema validation, both real-parser suites and packaging. Publication also checks the final source commit before tagging.
+- GitHub repository description, homepage and ten topics applied. Original 1280×640 social preview uploaded and visually verified in repository settings.
+- English contact destination responded HTTP 200 during publication.
+- Versioned downloads: https://github.com/LuigiConte/gpx-sample-kit/releases/tag/v1.0.0 — ZIP and adjacent SHA-256 file. The publication operator downloads both assets and compares them with the local release before reporting completion.
+- GitHub Pages remains disabled (`has_pages=false`). No package registry or parent-site deployment is part of this release.
