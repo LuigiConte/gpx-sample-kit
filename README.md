@@ -4,7 +4,7 @@
 
 **Small files. Useful differences.** Twelve synthetic GPX 1.1 fixtures for developers, tutorial authors and correctness tests, with exact expected properties, runnable tests using real parsers, and a static download gallery.
 
-A Free GPX Viewer project · [Runnable parser examples](examples/index.html) · [Sample catalog](CATALOG.md) · [License boundaries](licenses/README.md)
+A [Free GPX Viewer](https://freegpxviewer.com/) project · [Runnable parser examples](examples/index.html) · [Sample catalog](CATALOG.md) · [License boundaries](licenses/README.md)
 
 Every coordinate, elevation, name and timestamp is invented. These are **not real itineraries or navigation advice**. No account, upload, API key, map provider, telemetry, geocoding or DEM service is used. The optional parser examples install pinned packages from PyPI/npm; the gallery and core fixture validator need no packages. Samples are CC0; new code, documentation and original diagrams are MIT. No backlink is required.
 
