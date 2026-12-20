@@ -1,0 +1,25 @@
+{
+  "owner": "LuigiConte",
+  "name": "gpx-sample-kit",
+  "description": "Synthetic CC0 GPX fixtures with runnable Python and JavaScript parser tests, expected results and a static gallery. A Free GPX Viewer project.",
+  "homepage": "https://freegpxviewer.com",
+  "topics": [
+    "gpx",
+    "gpx-files",
+    "test-data",
+    "fixtures",
+    "synthetic-data",
+    "gps",
+    "xml",
+    "cc0",
+    "developer-tools",
+    "free-gpx-viewer"
+  ],
+  "intended_visibility": "public",
+  "publication_status": "publication-authorized",
+  "default_branch": "main",
+  "social_preview_source": "assets/cover.svg",
+  "social_preview_upload": "assets/social-preview.jpg",
+  "social_preview_alt": "GPX Sample Kit: twelve synthetic fixtures with separate points and segments. A Free GPX Viewer project.",
+  "pages_enabled": false
+}

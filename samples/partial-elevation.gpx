@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="GPX Sample Kit — Free GPX Viewer">
+  <metadata>
+    <name>A profile with gaps</name>
+    <desc>Synthetic fixture. Not a real itinerary or navigation advice. Missing elevations remain null; an explicit zero remains zero.</desc>
+  </metadata>
+  <trk>
+    <name>Partial altitude</name>
+    <trkseg>
+      <trkpt lat="0" lon="0">
+        <ele>10</ele>
+      </trkpt>
+      <trkpt lat="0.01" lon="0.01" />
+      <trkpt lat="0.02" lon="0">
+        <ele>0</ele>
+      </trkpt>
+      <trkpt lat="0.03" lon="0.02" />
+      <trkpt lat="0.04" lon="0.01">
+        <ele>20</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

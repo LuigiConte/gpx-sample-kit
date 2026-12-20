@@ -1,0 +1,3 @@
+# Optional example dependency, pinned wheel from PyPI. Core kit needs no packages.
+# Install: python -m pip install --require-hashes -r examples/python/requirements.txt
+gpxpy==1.6.2 --hash=sha256:289bc2d80f116c988d0a1e763fda22838f83005573ece2bbc6521817b26fb40a

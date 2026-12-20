@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="GPX Sample Kit — Free GPX Viewer">
+  <metadata>
+    <name>Unicode &amp; XML text</name>
+    <desc>Synthetic fixture. Not a real itinerary or navigation advice. Decoded names preserve accents, Japanese, emoji and literal angle brackets.</desc>
+  </metadata>
+  <wpt lat="0" lon="0">
+    <name>Caffè &amp; tè</name>
+    <desc>Quotes: "hello"; apostrophe: it’s; literal A &lt; B &amp; B &gt; A.</desc>
+  </wpt>
+  <wpt lat="0.01" lon="0.01">
+    <name>東京 &lt;campione&gt;</name>
+  </wpt>
+  <wpt lat="0.02" lon="0">
+    <name>Montaña 🧭</name>
+  </wpt>
+</gpx>

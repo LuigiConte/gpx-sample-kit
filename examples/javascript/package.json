@@ -1,0 +1,14 @@
+{
+  "name": "gpx-sample-kit-parser-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable GPX Sample Kit checks using togeojson and xmldom",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test-togeojson.mjs" },
+  "devDependencies": {
+    "@tmcw/togeojson": "7.1.4",
+    "@xmldom/xmldom": "0.9.12"
+  }
+}

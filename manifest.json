@@ -1,0 +1,506 @@
+{
+  "manifest_version": 1,
+  "kit_version": "1.0.0",
+  "name": "GPX Sample Kit",
+  "license": "CC0-1.0",
+  "coordinate_reference": "WGS84",
+  "synthetic": true,
+  "point_order": "Document order: wpt, then each rte/rtept, then each trk/trkseg/trkpt.",
+  "samples": [
+    {
+      "id": "track-basic",
+      "title": "A small track",
+      "description": "One track, one segment, all elevations present.",
+      "tags": [
+        "track",
+        "elevation"
+      ],
+      "file": "samples/track-basic.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 767,
+      "sha256": "437f7ffe0dae32c282a1b6c17b2e9f346278d0f545e781b160d769263791f501",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            5
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 5,
+        "elevations": [
+          10,
+          12,
+          15,
+          13,
+          10
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "route-basic",
+      "title": "A route, not a track",
+      "description": "Four route points; no recorded track segments.",
+      "tags": [
+        "route",
+        "missing-elevation"
+      ],
+      "file": "samples/route-basic.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 529,
+      "sha256": "71ef738f671b4b78688dafe65d809f2602c156b6a5d491e01ef10a4499f8147a",
+      "expected": {
+        "waypoints": 0,
+        "routes": 1,
+        "tracks": 0,
+        "track_segment_lengths": [],
+        "route_point_lengths": [
+          4
+        ],
+        "points": 4,
+        "elevations": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "waypoints",
+      "title": "Three named waypoints",
+      "description": "Standalone waypoints without a connecting path.",
+      "tags": [
+        "waypoint"
+      ],
+      "file": "samples/waypoints.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 522,
+      "sha256": "9ac8a0404308085f6bcda06181e849b42fc75cb401ee3e2900ebeb3a246846df",
+      "expected": {
+        "waypoints": 3,
+        "routes": 0,
+        "tracks": 0,
+        "track_segment_lengths": [],
+        "route_point_lengths": [],
+        "points": 3,
+        "elevations": [
+          null,
+          null,
+          null
+        ],
+        "timestamps": [
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0,
+        "point_names": [
+          "Alpha",
+          "Beta",
+          "Gamma"
+        ]
+      }
+    },
+    {
+      "id": "separate-segments",
+      "title": "Keep the gap",
+      "description": "Two segments of three points; never join the gap.",
+      "tags": [
+        "track",
+        "segments"
+      ],
+      "file": "samples/separate-segments.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 854,
+      "sha256": "d83b557fd0fe789e905c5fa406d823db7448e0b292329355bac3683d24052c12",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            3,
+            3
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 6,
+        "elevations": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "zero-elevation",
+      "title": "Zero is a value",
+      "description": "Three zero elevations are present, not missing.",
+      "tags": [
+        "track",
+        "zero-elevation"
+      ],
+      "file": "samples/zero-elevation.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 692,
+      "sha256": "28320779ca82476ccf967bfed403812faef0d875b318de42451b2e285b4dce74",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            4
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 4,
+        "elevations": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "missing-elevation",
+      "title": "No elevations",
+      "description": "All four ele elements are absent.",
+      "tags": [
+        "track",
+        "missing-elevation"
+      ],
+      "file": "samples/missing-elevation.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 540,
+      "sha256": "6a027e51b9f946b5e0cdd5a1758b5d7a405ca43ca1417a2fb0d693d124afa407",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            4
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 4,
+        "elevations": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "partial-elevation",
+      "title": "A profile with gaps",
+      "description": "Missing elevations remain null; an explicit zero remains zero.",
+      "tags": [
+        "track",
+        "partial-elevation"
+      ],
+      "file": "samples/partial-elevation.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 722,
+      "sha256": "c3d8875a8a6ff8eb5a95c85d83fee7d87370f4c1483694a05857dc3df0e502e4",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            5
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 5,
+        "elevations": [
+          10,
+          null,
+          0,
+          null,
+          20
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "unicode-escaping",
+      "title": "Unicode & XML text",
+      "description": "Decoded names preserve accents, Japanese, emoji and literal angle brackets.",
+      "tags": [
+        "waypoint",
+        "unicode",
+        "xml-escaping"
+      ],
+      "file": "samples/unicode-escaping.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 676,
+      "sha256": "1564cce780633fd655da9ffa1d4db635ac35859923e79eaf7432ddd62fed7635",
+      "expected": {
+        "waypoints": 3,
+        "routes": 0,
+        "tracks": 0,
+        "track_segment_lengths": [],
+        "route_point_lengths": [],
+        "points": 3,
+        "elevations": [
+          null,
+          null,
+          null
+        ],
+        "timestamps": [
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0,
+        "point_names": [
+          "Caffè & tè",
+          "東京 <campione>",
+          "Montaña 🧭"
+        ],
+        "descriptions": [
+          "Quotes: \"hello\"; apostrophe: it’s; literal A < B & B > A."
+        ]
+      }
+    },
+    {
+      "id": "multiple-objects",
+      "title": "Several independent objects",
+      "description": "Two waypoints, two routes, two tracks and three track segments.",
+      "tags": [
+        "track",
+        "route",
+        "waypoint",
+        "multiple-objects"
+      ],
+      "file": "samples/multiple-objects.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 1114,
+      "sha256": "aa1a9f80ae6fe8527fed64991c622c98a09629ed1b1e6887934db02f7f55d3db",
+      "expected": {
+        "waypoints": 2,
+        "routes": 2,
+        "tracks": 2,
+        "track_segment_lengths": [
+          [
+            3,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "route_point_lengths": [
+          2,
+          2
+        ],
+        "points": 13,
+        "elevations": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0,
+        "point_names": [
+          "One",
+          "Two"
+        ]
+      }
+    },
+    {
+      "id": "antimeridian",
+      "title": "Across ±180°",
+      "description": "Two antimeridian crossings inside one segment; do not draw a line across the world.",
+      "tags": [
+        "track",
+        "antimeridian"
+      ],
+      "file": "samples/antimeridian.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 736,
+      "sha256": "29c92a9daf4e46a4145d5171e5a5f6adf5febc5a7622f90e4be2aafb4618c785",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            4
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 4,
+        "elevations": [
+          0,
+          2,
+          4,
+          0
+        ],
+        "timestamps": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 2
+      }
+    },
+    {
+      "id": "empty-segment",
+      "title": "An empty segment",
+      "description": "An empty first segment is valid GPX 1.1; a second segment has three points.",
+      "tags": [
+        "track",
+        "segments",
+        "empty-segment"
+      ],
+      "file": "samples/empty-segment.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 571,
+      "sha256": "acb7b234e541ad28391d2f5bdf56882dd9eec5996f5d39327eb118a2b500a93f",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            0,
+            3
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 3,
+        "elevations": [
+          null,
+          null,
+          null
+        ],
+        "timestamps": [
+          null,
+          null,
+          null
+        ],
+        "antimeridian_crossings": 0
+      }
+    },
+    {
+      "id": "time-gaps",
+      "title": "Time is optional",
+      "description": "Three UTC timestamps, a missing time and an irregular interval. Do not invent timing.",
+      "tags": [
+        "track",
+        "time"
+      ],
+      "file": "samples/time-gaps.gpx",
+      "valid_gpx_1_1": true,
+      "bytes": 855,
+      "sha256": "916ae70d16a2f04b3a0e5949ec44cabc2a7fb7381571fea7f573a60a8151dd0a",
+      "expected": {
+        "waypoints": 0,
+        "routes": 0,
+        "tracks": 1,
+        "track_segment_lengths": [
+          [
+            4
+          ]
+        ],
+        "route_point_lengths": [],
+        "points": 4,
+        "elevations": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "timestamps": [
+          "2026-01-01T00:00:00Z",
+          "2026-01-01T00:01:00Z",
+          null,
+          "2026-01-01T01:00:00Z"
+        ],
+        "antimeridian_crossings": 0
+      }
+    }
+  ]
+}

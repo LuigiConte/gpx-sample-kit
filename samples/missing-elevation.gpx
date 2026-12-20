@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="GPX Sample Kit — Free GPX Viewer">
+  <metadata>
+    <name>No elevations</name>
+    <desc>Synthetic fixture. Not a real itinerary or navigation advice. All four ele elements are absent.</desc>
+  </metadata>
+  <trk>
+    <name>No altitude</name>
+    <trkseg>
+      <trkpt lat="0" lon="0" />
+      <trkpt lat="0.01" lon="0.01" />
+      <trkpt lat="0.02" lon="0" />
+      <trkpt lat="0.03" lon="0.02" />
+    </trkseg>
+  </trk>
+</gpx>
